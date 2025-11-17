@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator kosztów montazu</title>
+</head>
+<body>
+
+<section>
+    <h1>Kalkulator kosztow montazu</h1>
+
+    <form id="koszty-form">
+        <label for="szerokosc">Szeroko pomieszczenia [m]: </label>
+        <input type="number" id="szerokosc" name="szerokosc" required>
+        <br>
+
+        <label for="dlugosc">Dlugosc pomieszczenia [m]: </label>
+        <input type="number" id="dlugosc" name="dlugosc" required>
+        <br>
+
+        <p>Typ panelu:</p>
+
+        <input type="radio" id="panele_laminowane" name="typ_panelu" value="laminowane" required>
+        <label for="panele_laminowane">Panele laminowane</label><br>
+
+        <input type="radio" id="panele_winylowe" name="typ_panelu" value="winylowe">
+        <label for="panele_winylowe">Panele winylowe</label><br>
+
+        <input type="radio" id="deska_podlogowa" name="typ_panelu" value="deska">
+        <label for="deska_podlogowa">Deska podlogowa</label>
+        <br>
+
+        <button type="submit">Oblicz</button>
+    </form>
+
+    <p id="wynik"></p>
+</section>
+<p><a href="index.html" style="color: rgb(0, 0, 0);">Glowna strona</a></p>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz Zamowienia</title>
+</head>
+<body>
+    <h1>Formularz zamowienia</h1>
+    
+    <form action="zamow.php" method="POST">
+        <label for="model">Model: </label>
+        <select name="model" id="model">
+            <option value="model1">Model 1</option>
+            <option value="model2">Model 2</option>
+            <option value="model3">Model 3</option>
+        </select>
+        <label for="rozmiar">Rozmiar: </label>
+        <select name="rozmiar" id="rozmiar">
+            <option value="40">40</option>
+            <option value="41">41</option>
+            <option value="42">42</option>
+            <option value="43">43</option>
+        </select>
+        <label for="liczba_par">Liczba par: </label>
+        <input type="number" name="liczba_par" id="liczba_par" min="1" required>
+        <br><br>
+        <button type="submit">Zamow</button>
+    </form>
+    <p><a href="index.html" style="color: rgb(0, 0, 0);">Glowna strona</a></p>
+</body>
+</html>

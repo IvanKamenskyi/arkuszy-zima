@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raty</title>
+</head>
+<body>
+<section>
+    <h3>Oblicz miesieczna rate</h3>
+    <form id="raty-form">
+        <label for="kurs-react">Kurs React.js</label>
+        <input type="checkbox" id="kurs-react" name="kurs" value="react">
+        <br>
+        <label for="kurs-js">Kurs JavaScript</label>
+        <input type="checkbox" id="kurs-js" name="kurs" value="javascript">
+        <br>
+        <label for="liczba-rat">Liczba rat: </label>
+        <input type="number" id="liczba-rat" name="liczba-rat" required>
+        <br>
+        <label for="miasto">Wybierz miasto: </label>
+        <select id="miasto" name="miasto" required>
+            <option value="warszawa">Warszawa</option>
+            <option value="katowice">Katowice</option>
+            <option value="gdansk">Gdansk</option>
+        </select>
+        <br>
+        <button type="submit">Oblicz</button>
+    </form>
+    <p id="wynik"></p>
+</section>
+<p><a href="index.html" style="color: rgb(0, 0, 0);">Glowna strona</a></p>
+</body>
+</html>
